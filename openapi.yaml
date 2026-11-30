@@ -71,7 +71,10 @@ paths:
                     (0 to 4294967295)
                 variant:
                   type: string
-                  description: 'Hash variant: 32 (32-bit) or 128 (128-bit)'
+                  description: >-
+                    Hash variant: 32 (MurmurHash3_x86_32), 128
+                    (MurmurHash3_x86_128) or 128x64 (MurmurHash3_x64_128, the
+                    128-bit hash Python mmh3, Guava and Cassandra use)
               required:
                 - text
 components:
