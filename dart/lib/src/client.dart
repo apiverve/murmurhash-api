@@ -51,7 +51,7 @@ final _formatPatterns = {
 /// Parameters:
 /// * [text] (required) - The text to hash
 /// * [seed] - Seed value for the hash function, an unsigned 32-bit integer (0 to 4294967295) [min: 0, max: 4294967295]
-/// * [variant] - Hash variant: 32 (32-bit) or 128 (128-bit)
+/// * [variant] - Hash variant: 32 (MurmurHash3_x86_32), 128 (MurmurHash3_x86_128) or 128x64 (MurmurHash3_x64_128, the 128-bit hash Python mmh3, Guava and Cassandra use)
 class MurmurhashClient {
   final String apiKey;
   final String baseUrl;
