@@ -23,7 +23,7 @@ namespace APIVerve.API.MurmurHash
         public int? Seed { get; set; }
 
         /// <summary>
-        /// Hash variant: 32 (MurmurHash3_x86_32), 128 (MurmurHash3_x86_128) or 128x64 (MurmurHash3_x64_128, the 128-bit hash Python mmh3, Guava and Cassandra use)
+        /// Hash variant: 32 (MurmurHash3_x86_32), 128 (MurmurHash3_x86_128) or 128x64 (MurmurHash3_x64_128, the 128-bit hash Python mmh3, Guava and Cassandra use). The reference names x86_32, x86_128 and x64_128 are accepted too
         /// </summary>
         [JsonProperty("variant")]
         public string Variant { get; set; }
